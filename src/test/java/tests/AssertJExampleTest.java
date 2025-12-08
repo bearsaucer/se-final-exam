@@ -57,9 +57,9 @@ public class AssertJExampleTest
     @DisplayName("Collection Test not null and not empty")
     public void dogCollectionTest()
     {
-       assertThat(dListActual)
-               .isNotEmpty()
-               .doesNotContainNull();
+        assertThat(dListActual)
+                .isNotEmpty()
+                .doesNotContainNull();
     }
 
     @Test
